@@ -1,0 +1,18 @@
+{
+  "name": "e-reminder",
+  "version": "1.0.0",
+  "description": "",
+  "license": "Apache-2.0",
+  "author": "butterdogco",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.6.0"
+  }
+}
