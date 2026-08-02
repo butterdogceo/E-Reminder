@@ -48,8 +48,8 @@ function sendReminder() {
   client.login(process.env.DISCORD_BOT_TOKEN);
 }
 
-// Schedule the reminder to run on the first day of every month at 00:00 (midnight)
-cron.schedule('0 0 1 * *', () => {
+// Schedule the reminder to run on the first day of every month at 07:00 (12:00 midnight in PST)
+cron.schedule('0 7 1 * *', () => {
   console.log('Running scheduled task: Sending monthly reminder.');
   sendReminder();
 });
